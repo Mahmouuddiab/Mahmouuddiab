@@ -1,155 +1,140 @@
 <div align="center">
-  <img height="150" src="https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3MWc0djJxMTVoMHV0ZDNoaWlhZ2Q0MmcybjVpNW1nYnpoNXNscno5YyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/m6pvmOSXuTEPaKFWBz/giphy.gif" />
-</div>
 
----
+# Mahmoud Diab
 
-<div align="center">
+### Flutter Developer · Mobile Engineer
 
-  <a href="https://linkedin.com/in/mahmoud-diab" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&style=for-the-badge" height="28" />
-  </a>
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=2F80ED&center=true&vCenter=true&width=620&lines=Building+scalable+Flutter+apps;Clean+Architecture+%7C+BLoC+%7C+Riverpod;Firebase+%7C+Supabase+%7C+REST+APIs;AI-powered+mobile+experiences" alt="Typing SVG" />
+</a>
 
-  <a href="https://www.youtube.com" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=YouTube&logo=youtube&label=&color=FF0000&logoColor=white&style=for-the-badge" height="28" />
-  </a>
+<br/>
 
-  <a href="https://www.instagram.com" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Instagram&logo=instagram&label=&color=E4405F&logoColor=white&style=for-the-badge" height="28" />
-  </a>
-
-  <a href="https://wa.me/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=WhatsApp&logo=whatsapp&label=&color=25D366&logoColor=white&style=for-the-badge" height="28" />
-  </a>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/mahmoud-diab)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:diabmahmoud450@gmail.com)
+![Location](https://img.shields.io/badge/Dammam,_Saudi_Arabia-0F172A?style=for-the-badge&logo=googlemaps&logoColor=white)
+![Profile Views](https://komarev.com/ghpvc/?username=Mahmouuddiab&style=for-the-badge&color=2F80ED&label=PROFILE+VIEWS)
 
 </div>
 
 ---
 
-<h2 align="center">Flutter Developer & Mobile Engineer</h2>
+## 👋 About Me
 
----
+I'm an Egyptian **Flutter Developer** based in Dammam, Saudi Arabia, with **4+ years** of experience building scalable, production-ready cross-platform mobile applications. I care about clean code, solid architecture, and apps that feel fast and polished.
 
-## 👨‍💻 About Me
-
-**Mahmoud Diab**  
-Flutter Developer • Mobile Engineer • Clean Architecture Enthusiast 🚀  
-
-I am an Egyptian Flutter Developer based in Dammam, Saudi Arabia 🇸🇦 with 4+ years of experience building scalable mobile applications.
-
-- 🚀 Flutter Developer with 4+ years of experience in cross-platform development  
-- 📱 Specialized in Flutter, Clean Architecture, and State Management (Cubit, BLoC, Provider, Riverpod)  
-- 🔥 Experienced with Firebase, Supabase, REST APIs, and real-time applications  
-- 🤖 Integrated AI features using Gemini & OpenAI APIs  
-- 🌍 Built multilingual and internationalized applications  
-- 🏗️ Strong knowledge of software architecture, SOLID principles, and design patterns  
-- 📍 Worked with Google Maps, geolocation, and location-based services  
-- ☁️ Backend experience with Flask, Firebase, and Supabase  
-- 🔄 Skilled in Git, GitHub workflows, and CI/CD fundamentals  
-- ⚡ Passionate about clean code, performance optimization, and scalable systems  
+- 📱 Cross-platform apps with **Flutter & Dart** for Android and iOS
+- 🏗️ **Clean Architecture**, SOLID principles, and design patterns
+- 🔥 Full backend solutions with **Firebase**, **Supabase**, and **Flask**
+- 🤖 AI features powered by **Gemini** and **OpenAI** APIs
+- 🌍 Multilingual and internationalized applications
+- 📍 Google Maps, geolocation, and location-based services
 
 ---
 
 ## 🛠️ Tech Stack
 
-### 📱 Mobile Development
-- Flutter & Dart  
-- Android & iOS Development  
-- Responsive & Adaptive UI  
-- Localization & Internationalization  
-
-### 🧠 State Management
-- Cubit / BLoC  
-- Provider  
-- Riverpod  
-
-### 🌐 Backend & APIs
-- RESTful APIs  
-- Dio / Http  
-- Flask  
-- Firebase  
-- Supabase  
-
-### 🗄️ Database & Storage
-- Hive  
-- SharedPreferences  
-- SQLite  
-
-### 🔥 Firebase Services
-- Authentication  
-- Firestore  
-- Cloud Messaging (FCM)  
-- Analytics  
-- Storage  
-- Remote Config  
-
-### 🏗️ Architecture & Tools
-- Clean Architecture  
-- SOLID Principles  
-- Design Patterns  
-- GetIt / Injectable  
-- Git & GitHub  
-
-### 📌 Additional Skills
-- Google Maps Integration  
-- Push Notifications  
-- AI Integration (Gemini, OpenAI)  
-- E-commerce Apps  
-- Real-time Chat Apps  
-- Performance Optimization  
+<table>
+  <tr>
+    <td><b>Mobile</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" />
+      <img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white" />
+      <img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white" />
+      <img src="https://img.shields.io/badge/iOS-000000?style=flat-square&logo=apple&logoColor=white" />
+    </td>
+  </tr>
+  <tr>
+    <td><b>State Management</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/Cubit_/_BLoC-1E88E5?style=flat-square" />
+      <img src="https://img.shields.io/badge/Provider-0553B1?style=flat-square" />
+      <img src="https://img.shields.io/badge/Riverpod-00B8D4?style=flat-square" />
+    </td>
+  </tr>
+  <tr>
+    <td><b>Backend & APIs</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black" />
+      <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white" />
+      <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white" />
+      <img src="https://img.shields.io/badge/REST_APIs-009688?style=flat-square" />
+      <img src="https://img.shields.io/badge/Dio-5C6BC0?style=flat-square" />
+    </td>
+  </tr>
+  <tr>
+    <td><b>Database & Storage</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/Hive-FF9800?style=flat-square" />
+      <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" />
+      <img src="https://img.shields.io/badge/SharedPreferences-607D8B?style=flat-square" />
+      <img src="https://img.shields.io/badge/Firestore-FFA000?style=flat-square&logo=firebase&logoColor=white" />
+    </td>
+  </tr>
+  <tr>
+    <td><b>Firebase Services</b></td>
+    <td>
+      Auth · Firestore · FCM · Analytics · Storage · Remote Config
+    </td>
+  </tr>
+  <tr>
+    <td><b>Architecture & Tools</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/Clean_Architecture-6A1B9A?style=flat-square" />
+      <img src="https://img.shields.io/badge/SOLID-8E24AA?style=flat-square" />
+      <img src="https://img.shields.io/badge/GetIt_/_Injectable-455A64?style=flat-square" />
+      <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" />
+      <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" />
+      <img src="https://img.shields.io/badge/CI/CD-2088FF?style=flat-square&logo=githubactions&logoColor=white" />
+    </td>
+  </tr>
+  <tr>
+    <td><b>AI & Integrations</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" />
+      <img src="https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white" />
+      <img src="https://img.shields.io/badge/Google_Maps-4285F4?style=flat-square&logo=googlemaps&logoColor=white" />
+      <img src="https://img.shields.io/badge/Push_Notifications-FF5722?style=flat-square" />
+    </td>
+  </tr>
+</table>
 
 ---
 
 ## 🏆 Highlights
 
-- 🚀 Built and deployed multiple production Flutter apps  
-- 📱 Designed scalable apps using Clean Architecture  
-- 🔥 Integrated Firebase for full backend solutions  
-- 🤖 Developed AI-powered apps (chatbots, meal recommender systems)  
-- 🌍 Delivered multilingual cross-platform applications  
+| | |
+|---|---|
+| 🚀 **Production apps** | Built and deployed multiple production Flutter apps |
+| 🏗️ **Architecture** | Designed scalable apps using Clean Architecture |
+| 🔥 **Backend** | Integrated Firebase and Supabase for full backend solutions |
+| 🤖 **AI** | Developed AI-powered apps, including chatbots and a meal recommender |
+| 🌍 **Global reach** | Delivered multilingual, cross-platform applications |
+| 🛒 **Domains** | E-commerce, real-time chat, and location-based apps |
+
+---
+
+## 📌 Featured Projects
+
+<!-- Replace the repo names below with your own best projects -->
+
+<div align="center">
+
+[![Project 1](https://github-readme-stats.vercel.app/api/pin/?username=Mahmouuddiab&repo=YOUR_REPO_1&theme=tokyonight&hide_border=true)](https://github.com/Mahmouuddiab/YOUR_REPO_1)
+[![Project 2](https://github-readme-stats.vercel.app/api/pin/?username=Mahmouuddiab&repo=YOUR_REPO_2&theme=tokyonight&hide_border=true)](https://github.com/Mahmouuddiab/YOUR_REPO_2)
+
+</div>
 
 ---
 
 ## 🎯 Current Focus
 
-- 🚀 Building scalable production apps  
-- 🤖 Advancing AI-powered mobile experiences  
-- 🐍 Improving backend skills with Python & Flask  
-- ☁️ Exploring cloud-native architectures  
-- 🌟 Contributing to open-source projects  
-- 📚 Enhancing system design knowledge  
-
----
-
-## 📫 Connect With Me
-
-- 💼 LinkedIn: https://linkedin.com/in/mahmoud-diab  
-- 📧 Email: diabmahmoud450@gmail.com  
-- 📍 Location: Dammam, Saudi Arabia  
-
----
-
-## 🛠️ Languages & Tools
-
-<div align="left">
-
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg" height="40"/>
-<img width="10"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dart/dart-original.svg" height="40"/>
-<img width="10"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg" height="40"/>
-<img width="10"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40"/>
-<img width="10"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/android/android-original.svg" height="40"/>
-<img width="10"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/apple/apple-original.svg" height="40"/>
-<img width="10"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="40"/>
-<img width="10"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/googlecloud/googlecloud-original.svg" height="40"/>
-
-</div>
+- 🚀 Building scalable production apps
+- 🤖 Advancing AI-powered mobile experiences
+- 🐍 Strengthening backend skills with Python & Flask
+- ☁️ Exploring cloud-native architectures
+- 📚 Deepening system design knowledge
+- 🌟 Contributing to open-source projects
 
 ---
 
@@ -157,8 +142,27 @@ I am an Egyptian Flutter Developer based in Dammam, Saudi Arabia 🇸🇦 with 4
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Mahmouuddiab&show_icons=true&theme=default)
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=Mahmouuddiab&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mahmouuddiab&layout=compact&theme=tokyonight&hide_border=true" />
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Mahmouuddiab&layout=compact)
+<br/>
+
+<img src="https://streak-stats.demolab.com/?user=Mahmouuddiab&theme=tokyonight&hide_border=true" />
+
+</div>
+
+---
+
+## 📫 Let's Connect
+
+I'm open to interesting Flutter and mobile engineering opportunities.
+
+- 💼 LinkedIn: [linkedin.com/in/mahmoud-diab](https://linkedin.com/in/mahmoud-diab)
+- 📧 Email: [diabmahmoud450@gmail.com](mailto:diabmahmoud450@gmail.com)
+- 📍 Location: Dammam, Saudi Arabia
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2F80ED,100:56CCF2&height=100&section=footer" width="100%" />
 
 </div>
