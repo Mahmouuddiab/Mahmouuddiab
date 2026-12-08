@@ -114,16 +114,100 @@ I'm an Egyptian **Flutter Developer** based in Dammam, Saudi Arabia, with **4+ y
 
 ---
 
-## 📌 Featured Projects
+## 🚀 Featured Work
 
-<!-- Replace the repo names below with your own best projects -->
+> Production-grade mobile apps, built with **Clean Architecture**, tested patterns, and a focus on performance and user experience.
 
-<div align="center">
+<!--
+  HOW TO CUSTOMIZE: rename each project to your real app name, adjust the
+  description to match, and replace YOUR_REPO_X / store links. Delete any card you don't need.
+-->
 
-[![Project 1](https://github-readme-stats.vercel.app/api/pin/?username=Mahmouuddiab&repo=YOUR_REPO_1&theme=tokyonight&hide_border=true)](https://github.com/Mahmouuddiab/YOUR_REPO_1)
-[![Project 2](https://github-readme-stats.vercel.app/api/pin/?username=Mahmouuddiab&repo=YOUR_REPO_2&theme=tokyonight&hide_border=true)](https://github.com/Mahmouuddiab/YOUR_REPO_2)
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🤖 AI Meal Recommender</h3>
+      <p>Smart meal-suggestion app that turns user preferences into personalized recommendations using generative AI.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" />
+        <img src="https://img.shields.io/badge/Gemini_/_OpenAI-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" />
+        <img src="https://img.shields.io/badge/Cubit-1E88E5?style=flat-square" />
+        <img src="https://img.shields.io/badge/Clean_Architecture-6A1B9A?style=flat-square" />
+      </p>
+      <a href="https://github.com/Mahmouuddiab/YOUR_REPO_1">📂 Source</a> · <a href="#">🔗 Live / Store</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>💬 AI Chatbot Assistant</h3>
+      <p>Conversational assistant with a clean chat experience, built on top of LLM APIs and a scalable feature-first structure.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" />
+        <img src="https://img.shields.io/badge/Gemini_/_OpenAI-8E75B2?style=flat-square&logo=openai&logoColor=white" />
+        <img src="https://img.shields.io/badge/BLoC-1E88E5?style=flat-square" />
+        <img src="https://img.shields.io/badge/Dio-5C6BC0?style=flat-square" />
+      </p>
+      <a href="https://github.com/Mahmouuddiab/YOUR_REPO_2">📂 Source</a> · <a href="#">🔗 Live / Store</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🛒 E-Commerce Application</h3>
+      <p>Full shopping experience with authentication, product browsing and a cloud backend, designed to scale with the catalog.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" />
+        <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black" />
+        <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white" />
+        <img src="https://img.shields.io/badge/Riverpod-00B8D4?style=flat-square" />
+      </p>
+      <a href="https://github.com/Mahmouuddiab/YOUR_REPO_3">📂 Source</a> · <a href="#">🔗 Live / Store</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>⚡ Real-Time Chat App</h3>
+      <p>Instant messaging with live updates and push notifications, built on real-time Firebase streams.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" />
+        <img src="https://img.shields.io/badge/Firestore-FFA000?style=flat-square&logo=firebase&logoColor=white" />
+        <img src="https://img.shields.io/badge/FCM-FF5722?style=flat-square&logo=firebase&logoColor=white" />
+        <img src="https://img.shields.io/badge/Cubit-1E88E5?style=flat-square" />
+      </p>
+      <a href="https://github.com/Mahmouuddiab/YOUR_REPO_4">📂 Source</a> · <a href="#">🔗 Live / Store</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>📍 Location-Based App</h3>
+      <p>Map-driven experience using geolocation and Google Maps to surface what matters near the user.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" />
+        <img src="https://img.shields.io/badge/Google_Maps-4285F4?style=flat-square&logo=googlemaps&logoColor=white" />
+        <img src="https://img.shields.io/badge/Geolocation-009688?style=flat-square" />
+        <img src="https://img.shields.io/badge/Provider-0553B1?style=flat-square" />
+      </p>
+      <a href="https://github.com/Mahmouuddiab/YOUR_REPO_5">📂 Source</a> · <a href="#">🔗 Live / Store</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🌍 Multilingual Mobile App</h3>
+      <p>Fully localized, RTL-ready app delivering a native feel across languages and regions on Android and iOS.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" />
+        <img src="https://img.shields.io/badge/Localization-FF9800?style=flat-square" />
+        <img src="https://img.shields.io/badge/Hive-FF9800?style=flat-square" />
+        <img src="https://img.shields.io/badge/Remote_Config-FFCA28?style=flat-square&logo=firebase&logoColor=black" />
+      </p>
+      <a href="https://github.com/Mahmouuddiab/YOUR_REPO_6">📂 Source</a> · <a href="#">🔗 Live / Store</a>
+    </td>
+  </tr>
+</table>
 
-</div>
+### 💎 What I Bring to Your Team
+
+| | |
+|---|---|
+| 🏗️ **Architecture-first** | Clean Architecture, SOLID and dependency injection (GetIt / Injectable) so codebases stay maintainable as they grow |
+| ⚡ **Performance-minded** | Optimized rendering, efficient state management and smooth, responsive UI on every screen size |
+| 🔥 **End-to-end delivery** | From UI and state to APIs, Firebase / Supabase backends, push notifications and release |
+| 🤖 **AI-ready** | Practical integration of Gemini and OpenAI to ship intelligent features, not just demos |
+| 🌍 **Global-ready** | Localization, RTL and multi-region support built in from day one |
+| 🤝 **Team player** | Git workflows, code reviews and CI/CD fundamentals for smooth collaboration |
 
 ---
 
